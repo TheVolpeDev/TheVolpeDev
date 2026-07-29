@@ -142,6 +142,7 @@ _Languages & Technologies that I am currently taking a look at_
   [![Odin](https://img.shields.io/badge/odin-3882D2?style=for-the-badge&logo=odin&logoColor=white)](https://odin-lang.org/)
   [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
   [![SFML](https://img.shields.io/badge/SFML-8CC445?style=for-the-badge&logo=sfml&logoColor=white)](https://www.sfml-dev.org)
+  [![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=for-the-badge&logo=monogame&logoColor=white)](https://monogame.net/)
   
 </div>
 
