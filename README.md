@@ -14,7 +14,7 @@
   Feel free to contact me on any of the following
   <div>
     
-   **Discord:** @fabiogaming
+   **Discord:** @volpedev
    
    **Reddit:** https://www.reddit.com/user/FabioTheFox
    
@@ -27,7 +27,7 @@
   
   [![Hire me on Upwork](https://img.shields.io/badge/Hire%20Me%20On%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/~0167fb718f2b74dcd6)
   <strong>or</strong>
-  [![Support me on Kofi](https://img.shields.io/badge/Support%20Me%20On%20Kofi-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/fabiothefox)
+  [![Support me on Kofi](https://img.shields.io/badge/Support%20Me%20On%20Kofi-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/thevolpedev)
   
 </div>
   
