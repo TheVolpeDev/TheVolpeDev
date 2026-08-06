@@ -154,6 +154,13 @@ _Languages & Technologies that I am currently taking a look at_
 
    <img src="https://gwagwastats.vercel.app/api?username=thevolpedev&show_icons=true&theme=radical&include_all_commits=true" width="400">
    <img src="https://gwagwastats.vercel.app/api/top-langs/?username=thevolpedev&layout=compact&theme=radical&exclude_repo=gwagwastats" alt="Most Used Languages">
+
+  <img src="https://gwagwastats.vercel.app/api/wakatime?username=7a05ba25-18c7-49af-9467-ef58dd4db538&layout=compact&theme=radical&hide=JSON,Binary,Other,YAML&langs_count=10&custom_title=WakaTime%20Stats%20-%20Top%2010">
+   
+   [![wakatime](https://wakatime.com/badge/user/7a05ba25-18c7-49af-9467-ef58dd4db538.svg?style=for-the-badge)](https://wakatime.com/@7a05ba25-18c7-49af-9467-ef58dd4db538)
+
+   ---
+   _This is the old Wakatime section, since the geniuses behind it have decided to put changing / having handles behind a paywall_
    <img src="https://gwagwastats.vercel.app/api/wakatime?username=fabiothefox&layout=compact&theme=radical&hide=JSON,Binary,Other,YAML&langs_count=10&custom_title=WakaTime%20Stats%20-%20Top%2010">
    
    [![wakatime](https://wakatime.com/badge/user/f9f26bd5-f666-4a74-a821-cdeb5ba176ed.svg?style=for-the-badge)](https://wakatime.com/@f9f26bd5-f666-4a74-a821-cdeb5ba176ed)
