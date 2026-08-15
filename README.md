@@ -153,7 +153,7 @@ _Languages & Technologies that I am currently taking a look at_
   <div>
 
    <img src="https://gwagwastats.vercel.app/api?username=thevolpedev&show_icons=true&theme=radical&include_all_commits=true" width="400">
-   <img src="https://gwagwastats.vercel.app/api/top-langs/?username=thevolpedev&layout=compact&theme=radical&exclude_repo=gwagwastats" alt="Most Used Languages">
+   <img src="https://gwagwastats.vercel.app/api/top-langs/?username=thevolpedev&layout=compact&theme=radical&langs_count=6&size_weight=0.7&count_weight=0.3&exclude_repo=gwagwastats&hide=html,css,cmake,scss,less" alt="Most Used Languages">
 
    <img src="https://gwagwastats.vercel.app/api/wakatime?username=f9f26bd5-f666-4a74-a821-cdeb5ba176ed&layout=compact&theme=radical&hide=JSON,Binary,Other,YAML&langs_count=10&custom_title=WakaTime%20Stats%20-%20Top%2010">
    
