@@ -39,6 +39,7 @@ _This list might change over time to adapt to my latest activity_
 
 **Languages**
 
+Languages I usually use on a daily basis
 
 <div>
     
@@ -99,20 +100,26 @@ _This list might change over time to adapt to my latest activity_
     
 </div>
 
+**Game Development**
+<div>
+  
+  [![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org)
+  [![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)](https://www.raylib.com)
+  [![SFML](https://img.shields.io/badge/SFML-8CC445?style=for-the-badge&logo=sfml&logoColor=white)](https://www.sfml-dev.org)
+  [![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=for-the-badge&logo=monogame&logoColor=white)](https://monogame.net/)
+  
+</div>
+
 **Honorable Mentions**
 
 _Technologies I frequently use but don’t fit into a single category._
 <div>
 
 [![Discord.NET](https://img.shields.io/badge/Discord.NET-5865F2?style=for-the-badge&logo=.NET&logoColor=white)](https://discordnet.dev)
-[![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io)
-[![EntityFrameworkCore](https://img.shields.io/badge/EntityFrameworkCore-512BD4?style=for-the-badge&logo=.NET&logoColor=white)](https://learn.microsoft.com/ef/core)
-[![Expo SDK](https://img.shields.io/badge/Expo%20SDK-1C2024?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev)
-[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS%20%26%20NativeWind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![AvaloniaUI](https://img.shields.io/badge/AvaloniaUI-165BFF?style=for-the-badge&logo=avaloniaui&logoColor=white)](https://avaloniaui.net)
-[![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)](https://www.raylib.com)
 [![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)](https://www.redis.io)
+[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=RabbitMQ&logoColor=white)](https://www.rabbitmq.com/)
 
 </div>
 
@@ -138,11 +145,9 @@ _Languages & Technologies that I am currently taking a look at_
 
 <div>
   
-  [![Zig](https://img.shields.io/badge/zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white)](https://ziglang.org/)
   [![Odin](https://img.shields.io/badge/odin-3882D2?style=for-the-badge&logo=odin&logoColor=white)](https://odin-lang.org/)
   [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-  [![SFML](https://img.shields.io/badge/SFML-8CC445?style=for-the-badge&logo=sfml&logoColor=white)](https://www.sfml-dev.org)
-  [![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=for-the-badge&logo=monogame&logoColor=white)](https://monogame.net/)
+
   
 </div>
 
